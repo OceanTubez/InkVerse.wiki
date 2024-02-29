@@ -11,7 +11,7 @@ Once you've installed the above programs, you can move into the next step.
 
 # Running Node.js server locally
 
-Before typing in any commands, make sure to copy the path to the server file location! (VSCode > Right Click server Folder > Copy Path)
+Before typing in any commands, make sure to copy the path to the server file location! (VSCode > Right Click `server` Folder > Copy Path)
 
 Open Command Prompt (type CMD in search bar after pressing WIN key), and type in the following commands.
 
