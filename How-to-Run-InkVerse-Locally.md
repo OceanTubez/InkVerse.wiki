@@ -17,9 +17,9 @@ Open Command Prompt (type CMD in search bar after pressing WIN key), and type in
 
 `cd YOURPATHHEREFROMBEFORE`
 
-Then
+Then this command-
 
-'node server.js'
+`node server.js`
 
 You can now advance to the next step.
 
